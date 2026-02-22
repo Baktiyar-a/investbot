@@ -1,0 +1,6 @@
+python-telegram-bot==20.7
+apscheduler==3.10.4
+matplotlib==3.8.2
+python-dotenv==1.0.0
+psycopg2-binary==2.9.9
+flask==3.0.0

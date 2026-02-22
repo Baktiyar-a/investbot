@@ -1,0 +1,11 @@
+[
+    {"stock_name": "КазТрансОйл", "quantity": 2},
+    {"stock_name": "АлтынГолд", "quantity": 1},
+    {"stock_name": "Кселл", "quantity": 1},
+    {"stock_name": "ФортеБанк", "quantity": 21},
+    {"stock_name": "Кегок", "quantity": 2},
+    {"stock_name": "КМ Голд", "quantity": 3},
+    {"stock_name": "Эйр Астана", "quantity": 1},
+    {"stock_name": "КазАтомПром", "quantity": 1},
+    {"stock_name": "ХалыкБанк", "quantity": 7}
+]
